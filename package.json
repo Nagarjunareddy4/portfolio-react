@@ -1,0 +1,8 @@
+{
+  "homepage": "https://Nagarjunareddy4.github.io/portfolio-react",
+  "scripts": {
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  }
+}

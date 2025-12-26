@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-lightBg text-slate-800;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    @apply bg-darkBg text-gray-200;
+  }
+}
